@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 
-  <!-- Tags that describe or affect the page but are not rendered directly -->
-  <!-- Metadata, page title, icons, stylesheets, scripts, etc. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coolest Olympic Events</title>
+  <link href="styles.css" rel="stylesheet">
 
 </head>
 <body>
+  <div id = "page-container"></div>
 
   <header>
   <span>Coolest Olympic Events</span>
@@ -19,100 +22,76 @@
 
 <main>
   <section>
-    <h1>Event Highlights</h1>
-    <p>When it comes to the "cool factor" at the Olympics, few events can match the rhythmic intensity of the hurdles, the vertical mastery of sport climbing, and the sheer physics-defying spectacle of the pole vault. The hurdles are a masterclass in controlled aggression, where athletes maintain a blistering sprint while treating massive obstacles like mere suggestions. Transitioning from the track to the wall, sport climbing—specifically the "lead" and "bouldering" disciplines—captivates because it looks like a real-life superhero audition, requiring a mind-bending mix of finger strength and problem-solving. Finally, the pole vault stands as the ultimate crescendo of track and field; it is a terrifyingly beautiful combination of a gymnast’s grace and a vaulter’s bravery, launched five or six meters into the air on a piece of carbon fiber that looks like it’s moments away from snapping.</p>
+    <h1>The Top Dogs</h1>
+    <ol>
+      <li class = "title">Hurdles
+      <ul class = "subtext">
+        <li>Although the author may be slightly biased, hurdling is the ultimate combo of speed, rhythm, and drama. It takes an already thrilling sprint battle, and throws in 10 barriers the size of your kitchen counter! Anyone brave enough to take on the hurdles must be equipped with elite athleticism, and likely devilish good looks. </li>
+      </ul>
+      </li>
+      <li class = "title">Rock Climbing
+      <ul class = "subtext">
+        <li>Climbing embodies the adventurous and intense nature of the Olympics perfectly. The very essence of the sport is humans blowing past natural limits and defying gravity, pulling off mind-blowing feats of strength while impossibly high in the air.</li>
+      </ul>
+      </li>
+      <li class = "title">Pole Vault
+      <ul class = "subtext">
+        <li>Pole vault is about defying expectations and scratching the sky, soaring to ridiculous heights with nothing but a big stick. All there is to do is watch in awe as the athletes clear two-story buildings with ease.</li>
+      </ul>
+      </li>
+    </ol>
+    <p>So what do these events all have in common? Although they all present their own unique challenges and awesome moments, they share a common theme of grit, focus, and heck of a thrill for the audience.</p>
   </section>
 
   <aside>
     <h1>Honorable Mentions</h1>
-    <p>Beyond the top three, several other sports earn their "cool" credentials through high speed and high stakes.
-
-Surfing: It's the only event where the "stadium" is alive, moving, and capable of wiping you out, making every ride a unique collaboration with nature.
-
-Fencing: It brings a modern, high-tech edge to ancient combat, where the speed of a touch is often faster than the human eye can track.
-
-Rugby Sevens: This is essentially 14 minutes of pure, unadulterated chaos, featuring bone-crunching tackles and end-to-end sprints that leave the athletes—and the audience—completely breathless.</p>
+    <ul>
+      <li class = "title">Surfing</li>
+      <li class = "title">Fencing</li>
+      <li class = "title">Rugby</li>
+    </ul>
+    <p>Beyond the top three, several other sports deserve their coolness credentials.
+      Surfing: It's the only event where the "stadium" is alive, moving, and capable of wiping you out, making every ride a rad collaboration with nature.
+      Fencing: It brings a modern, high-tech edge to ancient combat, where the speed of each blow is often faster than the human eye can track.
+      Rugby: Essentially 14 minutes of pure chaos, featuring gnarly tackles and all-out sprints that leave the athletes (and the audience) completely breathless.</p>
   </aside>
 </main>
+<figure>
+  <img class = "grant" src = "https://www.reuters.com/resizer/v2/5DLBAUUO6NOQZNKWJ64JOL25KE.jpg?auth=3f12126d34f018961c19f7bf0d0935d3249ba4e01b268318a7f606a444e3a25e" alt = "Grant Holloway hurdling at the 2023 World Champs">
+  <img src = "https://usopm.org/wp-content/uploads/2025/08/sport-climbing-in-the-olympics-speed-climbing-discipline.png" alt = "Brooke Rabitou representing team USA">
+  <img class = "pv" src = "https://gray-wlbt-prod.gtv-cdn.com/resizer/v2/VOEAPAOOUNDTPJYQBZFP3YYDTQ.jpg?auth=d4c582cb7780217f6b79aa011923f5047d8b68411f185a696fa876e744251349&width=800&height=450&smart=true" alt = "Pole Vaulter mid-jump at Paris 2024">
+</figure>
+<div id = "tables">
+<table id = "Gold">
+  <caption>Most Dominant Countries</caption>
+  <tr><th>Country</th><th>Sport</th><th>Gold Medals</th></tr>
+  <tr><td>USA</td><td>Hurdles</td><td>19</td></tr>
+  <tr><td>Slovenia</td><td>Climbing</td><td>2</td></tr>
+  <tr><td>USA</td><td>Pole Vault</td><td>22</td></tr>
+</table>
 
+<table id = "Players">
+  <caption>Outstanding Athletes</caption>
+  <tr><th>Athlete</th><th>Sport</th><th>Country</th></tr>
+  <tr><td><a href = "https://en.wikipedia.org/wiki/Grant_Holloway">Grant Holloway</a></td><td>Hurdles</td><td>USA</td></tr>
+  <tr><td><a href = "https://en.wikipedia.org/wiki/Janja_Garnbret">Janja Garnbret</a></td><td>Climbing</td><td>Slovenia</td></tr>
+  <tr><td><a href = "https://en.wikipedia.org/wiki/Armand_Duplantis">Armando Duplantis</a></td><td>Pole Vault</td><td>Sweden</td></tr>
+</table>
+</div>
+<div id="facts">
+    <h2>Did You Know?</h2>
+    <p id="fact-display">Click the button for a random Olympic fact!</p>
+    <button id="fact-btn">Tell me a fact!</button>
+</div>
 <footer>
-  <p>The true beauty of the Olympic program lies in the fact that "cool" is entirely subjective, defined by the specific brand of excellence on display. For some, the coolness is found in the monastic focus and icy nerves of an archer hitting a ten-ring from 70 meters away. For others, it’s the counter-culture spirit of skateboarding and breaking, which prioritize individual style and creative expression over rigid standardized movements. Even the slower, more methodical sports like dressage or artistic swimming possess a unique aesthetic appeal, proving that whether it’s through raw power, technical precision, or artistic flair, every event finds a way to turn human effort into a form of high art. </p>
+  <p>The true beauty of the Olympics lies in the fact that coolness is entirely subjective, defined by the specific brand of excellence on display. For some, the coolness is found in the sheer focus and icy nerves of an archer hitting a bullseye from 50 meters away. For others, it’s the rebellious spirit of skateboarding, which prioritize individual style and creative expression over raw athleticism. Even the slower, more methodical sports like dressage or artistic swimming (which I didn't know existed until 2 summers ago) have unique aesthetics, proving that whether it’s through raw power, technical precision, or artistic flair, every event finds a way to turn human effort into a form of high art. </p>
 </footer>
-
+<form>
+  <label for = "name">What do you think is the coolest event?</label>
+  <input type = "text" id = "name">
+  <button type = "submit" id = "submit"> Submit</button>
+</form>
+<button id="toggle"> Toggle Theme </button>
+<script src="script.js"></script>
 </body>
 </html>
-
-<style>
-  header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 60px;
-    padding: 5px;
-    margin: 4px;
-    border: 2px solid;
-    background: radial-gradient(rgba(98, 165, 142, 0.756), rgb(102, 109, 102));
-    color: white;
-  }
-nav {
-  display: flex;
-  justify-content: space-between;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-  border: 3px;
-  padding: 3px;
-  margin: 3px;
-}
-  
-  
-  a {
-     font-size: 40px;
-     color: white;;
-  }
-  a:hover {
-    color: rgb(154, 215, 232);
-  }
-
-  main {
-    display: flex;
-    gap: 1rem;
-    color: white
-  }
-
-  section {
-    flex-grow: 1;
-    border: 2px solid;
-    padding: 5px;
-    margin: 3px;
-    background: radial-gradient(rgba(85, 161, 180, 0.756), rgb(60, 65, 60));
-  }
-
-  h1 {
-    display: flex;
-    justify-content: center;
-  }
-
-
-
-  aside {
-    max-width: 300px; /* or whatever size you want */
-    border: 2px solid;
-    flex-direction: column;
-    padding: 5px;
-    margin: 2px;
-    background: radial-gradient(rgba(160, 183, 133, 0.756), rgb(43, 46, 43));
-  }
-
-  footer {
-    width: 100%;
-    border: 2px solid;
-    padding: 5px;
-    margin: 2px;
-    background: radial-gradient(rgba(184, 88, 89, 0.756), rgb(52, 56, 52));
-    color: white;
-  }
- body {
-  background: linear-gradient(rgb(0, 0, 0), rgb(113, 86, 114))
-  }
-</style>
